@@ -22,21 +22,20 @@ body {
     background-color: #ffffff;
 }
 
-/* ======= ГЕОМЕТРИЧНИЙ КОНТЕЙНЕР (B6, B8, B9) ======= */
+/* ======= ГЕОМЕТРИЧНИЙ КОНТЕЙНЕР (Исправлено по видео) ======= */
 .container {
     width: 1158px;
-    padding-left: 15px;
-    padding-right: 15px;
-    margin: 0 auto; /* Центрування контейнера на екрані */
+    padding: 0 15px; /* Объединили padding-left/right в одну строку как просил ментор */
+    margin: 0 auto;  /* Центрирование контейнера на экране */
 }
 
-/* Універсальний клас для секцій стопки (B14, B15) */
+/* Универсальный класс для секций стопки (B14, B15) */
 .section {
     padding-top: 120px;
     padding-bottom: 120px;
 }
 
-/* Допоміжний клас для прихованих елементів */
+/* Вспомогательный класс для скрытых элементов */
 .visually-hidden {
     position: absolute;
     width: 1px;
@@ -77,8 +76,8 @@ body {
 
 .header-container {
     display: flex;
-    align-items: center;
-    justify-content: space-between; /* Лого+Навігація зліва, контакти справа */
+    align-items: center; /* Добавили выравнивание по вертикали из видео */
+    justify-content: space-between; /* Лого+Навигация слева, контакты справа */
 }
 
 .page-nav {
@@ -87,17 +86,17 @@ body {
 }
 
 .header-logo {
-    margin-right: 76px; /* Відступ логотипу від першого пункту меню */
+    margin-right: 76px; /* Отступ логотипа от первого пункта меню */
 }
 
 .nav-list {
     display: flex;
-    gap: 40px; /* Відступи між пунктами навігації */
+    gap: 40px; /* Отступы между пунктами навигации */
 }
 
 .nav-link {
     display: block;
-    padding: 24px 0; /* Щоб клікабельна область займала всю висоту хедера */
+    padding: 24px 0; /* Чтобы кликабельная область занимала всю высоту хедера */
     font-weight: 500;
     font-size: 16px;
     line-height: 1.5;
@@ -111,7 +110,7 @@ body {
     color: #404bbf;
 }
 
-/* Контакти */
+/* Контакты */
 .contacts {
     font-style: normal;
 }
@@ -137,13 +136,13 @@ body {
 /* ======= СЕКЦІЯ HERO ======= */
 .hero-section {
     background-color: #2e2f42;
-    padding: 188px 0; /* Великі внутрішні падінги для контенту головного екрана */
+    padding: 188px 0; /* Большие внутренние падинги для контента главного экрана */
     text-align: center;
 }
 
 .hero-title {
-    max-width: 496px; /* Обмеження ширини заголовка для перенесення */
-    margin: 0 auto 48px auto; /* Центрування та нижній маргін до кнопки (B3) */
+    max-width: 496px; /* Ограничение ширины заголовка для переноса */
+    margin: 0 auto 48px auto; /* Центрирование и нижний маргин до кнопки (B3) */
     font-size: 56px;
     line-height: 1.07;
     letter-spacing: 0.02em;
@@ -175,15 +174,15 @@ body {
 /* ======= СЕКЦІЯ ПЕРЕВАГ (B10) ======= */
 .advantages-list {
     display: flex;
-    gap: 24px; /* Проміжок між 4-ма картками переваг */
+    gap: 24px; /* Промежуток между 4-мя карточками преимуществ */
 }
 
 .advantages-item {
-    width: calc((100% - 72px) / 4); /* Формула ідеального розподілу на 4 колонки */
+    width: calc((100% - 72px) / 4); /* Формула идеального распределения на 4 колонки */
 }
 
 .advantages-subtitle {
-    margin-bottom: 8px; /* Відступ між підзаголовком та текстом (B3) */
+    margin-bottom: 8px; /* Отступ между подзаголовком и текстом (B3) */
     font-weight: 500;
     font-size: 20px;
     line-height: 1.2;
@@ -220,12 +219,12 @@ body {
 .team-item {
     background-color: #ffffff;
     width: calc((100% - 72px) / 4);
-    border-radius: 0px 0px 4px 4px; /* Скруглення нижніх кутів картки */
+    border-radius: 0px 0px 4px 4px; /* Скругление нижних углов карточки */
 }
 
-/* Контентна частина картки команди (B4, B5, B12) */
+/* Контентная часть карточки команды (B4, B5, B12) */
 .team-card-content {
-    padding: 32px 0; /* Внутрішні падінги від країв рамки до контенту дитини */
+    padding: 32px 0; /* Внутренние падинги от краев рамки до контента ребенка */
     text-align: center;
 }
 
@@ -257,20 +256,20 @@ body {
 
 .portfolio-list {
     display: flex;
-    flex-wrap: wrap; /* Дозволяє переносити картки на наступний рядок */
-    column-gap: 24px; /* Горизонтальний проміжок */
-    row-gap: 48px;    /* Вертикальний проміжок між рядками */
+    flex-wrap: wrap; /* Позволяет переносить карточки на следующий строку */
+    column-gap: 24px; /* Горизонтальный промежуток */
+    row-gap: 48px;    /* Вертикальный промежуток между строками */
 }
 
 .portfolio-item {
-    width: calc((100% - 48px) / 3); /* Формула розподілу на 3 колонки в ряду */
+    width: calc((100% - 48px) / 3); /* Формула распределения на 3 колонки в ряду */
 }
 
-/* Нижня текстова частина картки портфоліо з рамкою (B16) */
+/* Нижняя текстовая часть карточки портфолио с рамкой (B16) */
 .portfolio-card-content {
     padding: 32px 16px;
     border: 1px solid #e7e9fc;
-    border-top: none; /* Рамка є тільки зліва, справа та знизу («у нижній частині картки») */
+    border-top: none; /* Рамка есть только слева, справа и снизу */
 }
 
 .portfolio-subtitle {
@@ -296,7 +295,7 @@ body {
 
 .footer-text {
     max-width: 264px;
-    margin-top: 16px; /* Відступ від логотипу до тексту */
+    margin-top: 16px; /* Отступ от логотипа до текста */
     font-size: 16px;
     line-height: 1.5;
     letter-spacing: 0.02em;
